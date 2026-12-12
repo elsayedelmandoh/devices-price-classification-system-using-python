@@ -44,6 +44,15 @@ The Python project is designed to predict device prices, allowing sellers to cla
 
 Perform predictions for 10 devices from the test dataset.
 
+## Results
+
+![Feature importance from the notebook's RandomForest run](images/feature-importance.png)
+
+Feature importance from the notebook's `RandomForestClassifier` run on its own `train.csv` (2,000
+devices, 20 features): `ram` carries about 0.47 of the importance, then `battery_power` at 0.08 and
+the two pixel dimensions near 0.06 each. Validation accuracy is 0.89 on a 400-row holdout; the tuned
+model the notebook reports at the end reaches 0.9275.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
