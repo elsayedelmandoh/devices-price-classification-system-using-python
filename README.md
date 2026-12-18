@@ -13,9 +13,10 @@ The system consists of two main components:
     - [Data Preparing](#data-preparing)
     - [Evaluate Your Model](#evaluate-your-model)
     - [Optimize Your Model](#optimize-your-model)
-3. [Testing](#testing)
-4. [Contributing](#contributing)
-5. [Author](#author)
+3. [Kaggle Notebook](#kaggle-notebook)
+4. [Testing](#testing)
+5. [Contributing](#contributing)
+6. [Author](#author)
 
 ## Project Description
 
@@ -39,6 +40,10 @@ The Python project is designed to predict device prices, allowing sellers to cla
 
 1. **Feature Selection**: Analyze feature importance and remove less important features.
 2. **Hyperparameter Tuning**: Use `GridSearchCV` for hyperparameter tuning to optimize the model.
+
+## Kaggle Notebook
+
+Kaggle notebook: [device-price-band-random-forest](https://www.kaggle.com/code/elsayedelmandoh/device-price-band-random-forest) - the plain forest and the tuned pipeline retrained on one split, with the feature selection and grid search repeated, in a fresh Kaggle run.
 
 ## Testing
 
